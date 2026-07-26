@@ -1,0 +1,94 @@
+/* ---- GENERAL ---- */
+.container-booking {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 40px;
+  background: linear-gradient(to right, #314755, #26a0da);
+}
+
+/* ---- CARD ---- */
+.booking-card {
+  width: 420px;
+  background: white;
+  padding: 25px 30px;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+  z-index: 5;
+  position: relative;
+}
+
+/* Judul */
+.title {
+  text-align: center;
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 5px;
+  color: #1b3c59;
+}
+
+.subtitle {
+  text-align: center;
+  color: #555;
+  margin-bottom: 25px;
+}
+
+/* ---- FORM ---- */
+.form-box label {
+  font-weight: 600;
+  color: #333;
+}
+
+.form-box input,
+.form-box select {
+  width: 100%;
+  padding: 12px;
+  margin-top: 6px;
+  margin-bottom: 18px;
+  border-radius: 8px;
+  border: 1px solid #bbb;
+  font-size: 15px;
+  transition: 0.2s ease-in-out;
+  background: #fff;
+  z-index: 10;
+  position: relative;
+}
+
+.form-box input:focus,
+.form-box select:focus {
+  border-color: #26a0da;
+  box-shadow: 0 0 8px rgba(38, 160, 218, 0.4);
+  outline: none;
+}
+
+/* ---- BUTTON ---- */
+.btn-submit {
+  width: 100%;
+  padding: 13px;
+  background: #26a0da;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.btn-submit:hover {
+  background: #1f90c7;
+  transform: scale(1.03);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+}
+
+/* ---- SUCCESS MESSAGE ---- */
+.success-msg {
+  padding: 12px;
+  background: #d4f7d9;
+  border-left: 5px solid #31a05f;
+  border-radius: 6px;
+  color: #257c45;
+  margin-bottom: 15px;
+}

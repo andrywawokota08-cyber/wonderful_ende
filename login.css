@@ -1,0 +1,83 @@
+/* FULLSCREEN BACKGROUND */
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  width: 100vw;
+  font-family: "Poppins", sans-serif;
+
+  /* PENTING: gunakan path gambar upload */
+  background-image: url("https://i.ibb.co.com/7dDn44y0/619785b6f2673.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* OVERLAY */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.45);
+}
+
+/* LOGIN BOX */
+.login-box {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 360px;
+  padding: 32px;
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(2px);
+}
+
+/* JUDUL */
+.login-box h2 {
+  font-size: 26px;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+/* INPUT */
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+/* TOMBOL */
+button {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(45deg, #4e4376, #2b5876);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* REGISTER LINK */
+.reg {
+  margin-top: 10px;
+}
+
+.reg a {
+  color: #2b5876;
+  font-weight: bold;
+  text-decoration: none;
+}

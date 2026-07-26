@@ -1,0 +1,115 @@
+/* ====== GLOBAL ====== */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+}
+
+/* ====== TITLE ====== */
+.title-transaksi {
+  text-align: center;
+  font-size: 28px;
+  margin-top: 25px;
+  margin-bottom: 20px;
+}
+
+/* ====== TABLE CONTAINER ====== */
+.table-container {
+  width: 95%;
+  margin: auto;
+  overflow-x: auto;
+}
+
+/* ====== TABLE STYLE ====== */
+.transaksi-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.transaksi-table th {
+  background: #007bff;
+  color: white;
+  padding: 12px;
+  text-align: left;
+}
+
+.transaksi-table td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+/* ====== BUTTON BAYAR ====== */
+.btn-bayar {
+  padding: 8px 14px;
+  background: #28a745;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.btn-bayar:hover {
+  background: #218838;
+}
+
+/* ====== PAYMENT CARD ====== */
+.pay-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.pay-card {
+  width: 430px;
+  background: white;
+  padding: 20px 25px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+.pay-card h2 {
+  margin-bottom: 10px;
+}
+
+.pay-card h3 {
+  margin-top: 20px;
+}
+
+/* ====== SELECT METODE ====== */
+.select-pay {
+  width: 100%;
+  padding: 12px;
+  border-radius: 7px;
+  border: 1px solid #aaa;
+  margin-bottom: 15px;
+  font-size: 16px;
+}
+
+/* ====== BUTTON BAYAR SEKARANG ====== */
+.btn-submit-pay {
+  width: 100%;
+  padding: 12px;
+  background: #007bff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  color: white;
+  cursor: pointer;
+}
+
+.btn-submit-pay:hover {
+  background: #0069d9;
+}
+
+/* ====== SUCCESS MESSAGE ====== */
+.success-msg {
+  margin-top: 15px;
+  padding: 10px;
+  background: #d4edda;
+  color: #155724;
+  border-radius: 6px;
+}

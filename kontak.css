@@ -1,0 +1,150 @@
+/* ------------------------------------------- */
+/* ---------- GLOBAL & BODY (Dark Gradient) ---------- */
+/* ------------------------------------------- */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", sans-serif;
+  line-height: 1.6;
+  /* Gradien latar belakang yang sama */
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: #e0e0e0;
+  min-height: 100vh;
+  /* Tengahkan konten form secara vertikal dan horizontal */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ------------------------------------------- */
+/* ---------- JUDUL DAN DESKRIPSI (Di Tengah) ---------- */
+/* ------------------------------------------- */
+h2 {
+  text-align: center;
+  font-size: 2.5em;
+  font-weight: 800;
+  color: #f0f0f0;
+  padding-top: 30px;
+  margin-bottom: 5px;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  /* Aksen garis di bawah judul */
+  border-bottom: 3px solid #5a85e6;
+  display: inline-block;
+  padding-bottom: 10px;
+}
+
+/* ------------------------------------------- */
+/* ---------- FORM WADAH (Glassmorphism Box) ---------- */
+/* ------------------------------------------- */
+form {
+  max-width: 450px; /* Batasi lebar form */
+  width: 90%;
+  margin: 30px auto 60px auto;
+  padding: 40px;
+  border-radius: 20px;
+
+  /* Efek Glassmorphism yang sama */
+  backdrop-filter: blur(15px);
+  background: rgba(255, 255, 255, 0.08);
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+  animation: fadeIn 0.8s ease forwards;
+  opacity: 0;
+}
+
+/* ------------------------------------------- */
+/* ---------- INPUT STYLE (Clean & Fokus) ---------- */
+/* ------------------------------------------- */
+input,
+textarea {
+  width: 100%;
+  padding: 14px;
+  margin: 12px 0;
+  font-size: 1em;
+  border-radius: 10px;
+  border: none;
+  background: rgba(255, 255, 255, 0.95);
+  color: #333;
+  transition: all 0.4s ease;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+textarea {
+  height: 120px; /* Lebih tinggi untuk pesan */
+  resize: vertical; /* Hanya bisa diresize vertikal */
+}
+
+input:focus,
+textarea:focus {
+  /* Warna fokus yang sama */
+  border: 2px solid #5a85e6;
+  box-shadow: 0 0 15px rgba(90, 133, 230, 0.8);
+  background: white;
+  transform: scale(1.01);
+  outline: none;
+}
+
+/* Placeholder */
+input::placeholder,
+textarea::placeholder {
+  color: #999;
+}
+
+/* ------------------------------------------- */
+/* ---------- BUTTON (Kirim) ---------- */
+/* ------------------------------------------- */
+button {
+  width: 100%;
+  padding: 15px;
+  font-size: 1.1em;
+  font-weight: 600;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  /* Gradien yang sama */
+  background: linear-gradient(45deg, #5a85e6, #3d68b9);
+  transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+  margin-top: 20px;
+}
+
+button:hover {
+  transform: translateY(-4px);
+  background: linear-gradient(45deg, #3d68b9, #5a85e6);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.4);
+}
+
+/* ------------------------------------------- */
+/* ---------- ANIMASI ---------- */
+/* ------------------------------------------- */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ------------------------------------------- */
+/* ---------- RESPONSIVE ---------- */
+/* ------------------------------------------- */
+@media (max-width: 500px) {
+  h2 {
+    font-size: 2em;
+    padding-top: 15px;
+  }
+  form {
+    padding: 30px 20px;
+    margin-top: 20px;
+  }
+  input,
+  textarea,
+  button {
+    padding: 12px;
+    font-size: 0.95em;
+  }
+}

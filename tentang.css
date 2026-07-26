@@ -1,0 +1,176 @@
+/* ------------------------------------------- */
+/* ---------- GLOBAL & BODY (Dark Gradient) ---------- */
+/* ------------------------------------------- */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", sans-serif;
+  line-height: 1.7;
+  /* Gradien latar belakang yang sama dengan form registrasi */
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: #e0e0e0; /* Warna teks default yang terang */
+  min-height: 100vh; /* Memastikan body mengisi seluruh viewport */
+}
+
+/* ------------------------------------------- */
+/* ---------- HERO SECTION (Kabupaten Ende - Di Tengah) ---------- */
+/* ------------------------------------------- */
+.hero-tentang {
+  text-align: center; /* Menengahkan semua konten di dalamnya */
+  padding: 100px 20px 60px; /* Padding atas besar untuk kesan hero */
+  color: #f0f0f0;
+  /* Contoh background image atau warna yang kuat */
+  background: rgba(0, 0, 0, 0.4);
+  margin-bottom: 40px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Judul Utama */
+.hero-tentang h1 {
+  font-size: 3.8em;
+  font-weight: 900;
+  margin-bottom: 5px;
+  text-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+  letter-spacing: 1.5px;
+  color: #5a85e6; /* Warna fokus yang menonjol */
+}
+
+/* Deskripsi Pendek */
+.hero-tentang p {
+  font-size: 1.6em;
+  font-weight: 300;
+  color: #b0b0b0;
+  max-width: 800px;
+  margin: 0 auto; /* Tengahkankan paragraf */
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+/* ------------------------------------------- */
+/* ---------- CONTAINER KONTEN UTAMA (Di Tengah) ---------- */
+/* ------------------------------------------- */
+.tentang-container {
+  max-width: 900px; /* Lebar maksimum untuk konten utama */
+  margin: 0 auto; /* Menengahkan container di halaman */
+  padding: 0 20px; /* Padding samping untuk responsif */
+}
+
+/* ------------------------------------------- */
+/* ---------- SECTION BOX (Glassmorphism) ---------- */
+/* ------------------------------------------- */
+.section-box {
+  padding: 30px 40px;
+  margin-bottom: 30px;
+  border-radius: 15px;
+  /* Efek Glassmorphism */
+  backdrop-filter: blur(15px);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.section-box:hover {
+  transform: translateY(-3px);
+  border-color: rgba(90, 133, 230, 0.5);
+}
+
+/* ------------------------------------------- */
+/* ---------- STYLING TEKS KONTEN DI DALAM BOX ---------- */
+/* ------------------------------------------- */
+
+/* Judul Section (H2) - Ini akan di "pinggir" (rata kiri) */
+.section-box h2 {
+  text-align: left; /* **MEMBUAT JUDUL RATA KIRI DI DALAM KOTAK** */
+  color: #f0f0f0;
+  margin-bottom: 20px;
+  font-size: 2em;
+  font-weight: 700;
+  /* Garis bawah penekanan */
+  border-left: 5px solid #5a85e6; /* Menggunakan border kiri sebagai aksen */
+  padding-left: 15px;
+}
+
+/* Paragraf */
+.section-box p {
+  color: #e0e0e0;
+  font-size: 1.05em;
+  margin-bottom: 20px;
+  text-align: justify;
+  font-weight: 300;
+}
+
+/* Teks Penting/Tebal */
+.section-box p b,
+.section-box ul li b {
+  color: #8cadda; /* Biru muda yang kontras */
+  font-weight: 700;
+}
+
+/* Daftar (Ul) Budaya */
+.ul-budaya {
+  list-style: none; /* Hapus bullet default */
+  padding-left: 0;
+}
+
+.ul-budaya li {
+  margin-bottom: 12px;
+  padding-left: 25px;
+  position: relative;
+  font-size: 1em;
+}
+
+/* Mengganti bullet point dengan aksen keren */
+.ul-budaya li::before {
+  content: "💠"; /* Simbol atau ikon keren */
+  color: #5a85e6;
+  font-size: 1.2em;
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+
+/* ------------------------------------------- */
+/* ---------- RESPONSIVE ---------- */
+/* ------------------------------------------- */
+@media (max-width: 950px) {
+  .tentang-container {
+    padding: 0 15px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-tentang h1 {
+    font-size: 3em;
+  }
+  .hero-tentang p {
+    font-size: 1.4em;
+  }
+}
+
+@media (max-width: 550px) {
+  .hero-tentang {
+    padding: 80px 15px 40px;
+  }
+  .hero-tentang h1 {
+    font-size: 2.2em;
+  }
+  .hero-tentang p {
+    font-size: 1.1em;
+  }
+  .section-box {
+    padding: 25px 20px;
+    margin-bottom: 20px;
+  }
+  .section-box h2 {
+    font-size: 1.6em;
+    text-align: center; /* Di layar sangat kecil, judul box lebih baik di tengah */
+    border-left: none;
+    padding-left: 0;
+    border-bottom: 3px solid #5a85e6;
+    padding-bottom: 5px;
+  }
+  .section-box p {
+    font-size: 1em;
+  }
+}

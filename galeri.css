@@ -1,0 +1,137 @@
+/* ------------------------------------------- */
+/* ---------- GLOBAL & BODY (Dark Gradient) ---------- */
+/* ------------------------------------------- */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", sans-serif;
+  line-height: 1.6;
+  /* Gradien latar belakang yang sama (Konsisten dengan tentang.css) */
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: #e0e0e0;
+  min-height: 100vh;
+}
+
+/* ------------------------------------------- */
+/* ---------- JUDUL DAN DESKRIPSI (Di Tengah) ---------- */
+/* ------------------------------------------- */
+h2 {
+  text-align: center;
+  font-size: 2.8em;
+  font-weight: 800;
+  color: #f0f0f0;
+  padding-top: 50px;
+  margin-bottom: 5px;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  /* Aksen garis di bawah judul */
+  border-bottom: 3px solid #5a85e6;
+  display: inline-block; /* Agar border hanya selebar teks */
+  padding-bottom: 10px;
+}
+
+p {
+  text-align: center;
+  font-size: 1.2em;
+  color: #b0b0b0;
+  margin-bottom: 40px;
+  font-weight: 300;
+}
+
+/* Memastikan h2 dan p berada di tengah halaman */
+.gallery-header-wrapper {
+  text-align: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ------------------------------------------- */
+/* ---------- GALERI CONTAINER (GRID LAYOUT) ---------- */
+/* ------------------------------------------- */
+.gallery-container {
+  max-width: 1200px;
+  margin: 0 auto 60px auto;
+  padding: 0 20px;
+  display: grid;
+  /* 3 kolom untuk desktop, responsif */
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+/* ------------------------------------------- */
+/* ---------- GALLERY ITEM (Glassmorphism Card) ---------- */
+/* ------------------------------------------- */
+.gallery-item {
+  /* Glassmorphism Styling yang sama */
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.2); /* Border lebih jelas */
+  backdrop-filter: blur(5px); /* Efek blur pada kartu */
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  cursor: pointer;
+}
+
+/* Efek Hover yang Keren (Sama seperti section-box di halaman tentang) */
+.gallery-item:hover {
+  transform: translateY(-5px); /* Mengangkat sedikit */
+  box-shadow: 0 15px 35px rgba(90, 133, 230, 0.4); /* Bayangan dengan warna aksen fokus */
+}
+
+/* Gambar */
+.gallery-item img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.6s ease;
+}
+
+/* Efek zoom gambar saat hover */
+.gallery-item:hover img {
+  transform: scale(1.05);
+}
+
+/* Keterangan Foto */
+.gallery-item p {
+  text-align: center;
+  /* Warna aksen yang digunakan pada form dan halaman tentang */
+  color: #8cadda;
+  font-size: 1.1em;
+  font-weight: 600;
+  padding: 15px 10px;
+  margin: 0;
+  /* Memberikan pemisah halus antara gambar dan teks */
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(0, 0, 0, 0.1);
+}
+
+/* ------------------------------------------- */
+/* ---------- RESPONSIVE ---------- */
+/* ------------------------------------------- */
+@media (max-width: 1000px) {
+  .gallery-container {
+    /* 2 kolom untuk tablet */
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+  }
+}
+
+@media (max-width: 650px) {
+  h2 {
+    font-size: 2.2em;
+    padding-top: 30px;
+  }
+  p {
+    font-size: 1em;
+    margin-bottom: 25px;
+  }
+  .gallery-container {
+    /* 1 kolom untuk mobile */
+    grid-template-columns: 1fr;
+    padding: 0 15px;
+  }
+  .gallery-item img {
+    height: 250px;
+  }
+}
